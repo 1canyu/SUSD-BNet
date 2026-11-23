@@ -1,6 +1,0 @@
-# First install a CUDA-enabled PyTorch compatible with your NVIDIA driver and WSL.
-torch>=2.3
-numpy>=1.24
-Pillow>=10.0
-scipy>=1.10
-pytest>=8.0
